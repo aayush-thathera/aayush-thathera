@@ -23,7 +23,7 @@ I'm a Full Stack Developer at GoTechnosys, with an MCA from VIT Bhopal.
 
 `Next.js` `TypeScript` `Three.js` `MongoDB`
 
-**[Live site](https://beastforge-fitness.vercel.app)** · **[Code](https://github.com/aayush-thathera/beastforge-fitness)**
+**[Live site](https://beastforge-fitness.vercel.app)** · **[Code](https://github.com/aayush-thathera/TrainedByRADHEY)**
 
 </td>
 <td width="50%" valign="top">
