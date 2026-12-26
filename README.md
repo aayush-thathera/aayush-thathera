@@ -1,15 +1,25 @@
 # Hi, I'm Aayush Thathera 👋
 
-### Full-Stack Developer · MERN, Next.js & TypeScript
+### SDET · Java Developer · Automation Testing
 
-I build web apps end to end: the interface, the API, the database and the tests that keep them reliable.
-I'm a Full Stack Developer at GoTechnosys, with an MCA from VIT Bhopal.
+I build test automation that catches bugs before users do, and I write the kind of code I test.
+I'm an SDET at GoTechnosys, with an MCA from VIT Bhopal.
 
 [![Email](https://img.shields.io/badge/Email-Get_in_touch-FF6B1A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aayushthathera94@gmail.com)
 
 ---
 
-## 🚀 Best projects
+## 🧪 What I do
+
+- **Test automation:** 300+ functional and regression tests automated with Playwright and Selenium WebDriver
+- **CI/CD:** suites run in Jenkins pipelines with TestNG, saving about 75 hours of manual regression per release
+- **API testing:** REST endpoints checked in Postman for responses, status codes and data integrity
+- **Java:** object-oriented programming, data structures and algorithms. See my [Java DSA practice](https://github.com/aayush-thathera/java_dsa)
+- **Development:** full-stack apps with React, Next.js, Node.js and MongoDB, so I can trace a bug to its cause
+
+---
+
+## 🚀 Projects I've built
 
 <table>
 <tr>
@@ -94,15 +104,15 @@ Concurrency-safe API with a rolling request limit per user, plus a product catal
 
 ## 🧰 Toolbox
 
-**Frontend**<br>
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwindcss) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs)
+**Testing**<br>
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square) ![TestNG](https://img.shields.io/badge/TestNG-CC4B00?style=flat-square) ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 
-**Backend and data**<br>
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Languages**<br>
+![Java](https://img.shields.io/badge/Java-B07219?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-A88B00?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
-**Testing and CI**<br>
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+**Development**<br>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ---
 
-**Have a project or a role in mind?** [Send me an email](mailto:aayushthathera94@gmail.com).
+**Hiring for an SDET, automation testing or Java role?** [Send me an email](mailto:aayushthathera94@gmail.com).
