@@ -12,7 +12,7 @@ I'm an SDET at GoTechnosys, with an MCA from VIT Bhopal.
 
 ## 🧪 What I do
 
-- **Web testing:** 200+ functional and regression tests automated with Playwright and Selenium WebDriver, in a TypeScript framework built on the Page Object Model
+- **Web testing:** 200+ functional and regression tests automated with Playwright and Selenium WebDriver, including a Playwright and TypeScript framework on the Page Object Model
 - **Mobile testing:** mobile apps automated with Appium, and Petrol Framework used as one approach for web and mobile automation
 - **API testing:** REST APIs tested in Postman for requests, responses, status codes and data integrity. My own projects include [64 passing JUnit and PostgreSQL integration tests for the Food First API](https://github.com/aayush-thathera/food-first/blob/main/docs/TEST-REPORT.md) and a [Postman collection for the Apna Store API](https://github.com/aayush-thathera/apna-store/blob/main/docs/postman.json)
 - **CI/CD:** regression suites run in Jenkins pipelines with TestNG, and GitHub Actions checks my own projects
