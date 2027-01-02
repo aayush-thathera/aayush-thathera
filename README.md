@@ -2,7 +2,7 @@
 
 ### SDET · Java Developer · Automation Testing
 
-I build test automation that catches bugs before users do, and I write the kind of code I test.
+I build web, mobile and API test automation that catches bugs before users do, and I write the kind of code I test.
 I'm an SDET at GoTechnosys, with an MCA from VIT Bhopal.
 
 [![Email](https://img.shields.io/badge/Email-Get_in_touch-FF6B1A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aayushthathera94@gmail.com)
@@ -12,9 +12,10 @@ I'm an SDET at GoTechnosys, with an MCA from VIT Bhopal.
 
 ## 🧪 What I do
 
-- **Test automation:** 200+ functional and regression tests automated with Playwright and Selenium WebDriver
+- **Web testing:** 200+ functional and regression tests automated with Playwright and Selenium WebDriver, including a Playwright and TypeScript framework on the Page Object Model
+- **Mobile testing:** mobile apps automated with Appium, and Petrol Framework used as one approach for web and mobile automation
+- **API testing:** REST APIs tested in Postman for requests, responses, status codes and data integrity. My own projects include [64 passing JUnit and PostgreSQL integration tests for the Food First API](https://github.com/aayush-thathera/food-first/blob/main/docs/TEST-REPORT.md) and a [Postman collection for the Apna Store API](https://github.com/aayush-thathera/apna-store/blob/main/docs/postman.json)
 - **CI/CD:** regression suites run in Jenkins pipelines with TestNG, and GitHub Actions checks my own projects
-- **API testing:** REST endpoints checked in Postman for responses, status codes and data integrity
 - **Java:** two full applications in Java 21 and Spring Boot, tested with JUnit 5: [Food First](https://github.com/aayush-thathera/food-first) and [Apna Store](https://github.com/aayush-thathera/apna-store)
 - **Development:** full-stack apps with React, Next.js, Node.js and MongoDB, so I can trace a bug to its cause
 - **3D on the web:** interactive scenes with Three.js, tuned to run smoothly on phones
@@ -112,7 +113,7 @@ Demo online store in Java with 5,026 products, typo-tolerant search, cart, wishl
 ## 🧰 Toolbox
 
 **Testing**<br>
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square) ![TestNG](https://img.shields.io/badge/TestNG-CC4B00?style=flat-square) ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Appium](https://img.shields.io/badge/Appium-662D91?style=flat-square&logo=appium&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square) ![TestNG](https://img.shields.io/badge/TestNG-CC4B00?style=flat-square) ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Appium](https://img.shields.io/badge/Appium-662D91?style=flat-square&logo=appium&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
 
 **Languages**<br>
 ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-A88B00?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
