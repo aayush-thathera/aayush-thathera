@@ -14,8 +14,8 @@ I'm an SDET at GoTechnosys, with an MCA from VIT Bhopal.
 
 - **Web testing:** 200+ functional and regression tests automated with Playwright and Selenium WebDriver, in a TypeScript framework built on the Page Object Model
 - **Mobile testing:** mobile apps automated with Appium, and Petrol Framework used as one approach for web and mobile automation
+- **API testing:** REST APIs tested in Postman for requests, responses, status codes and data integrity. My own projects include [64 passing JUnit and PostgreSQL integration tests for the Food First API](https://github.com/aayush-thathera/food-first/blob/main/docs/TEST-REPORT.md) and a [Postman collection for the Apna Store API](https://github.com/aayush-thathera/apna-store/blob/main/docs/postman.json)
 - **CI/CD:** regression suites run in Jenkins pipelines with TestNG, and GitHub Actions checks my own projects
-- **API testing:** REST APIs tested in Postman for requests, responses, status codes and data integrity. In my own projects, JUnit 5 tests run the API against a real PostgreSQL database: [64 in Food First](https://github.com/aayush-thathera/food-first/blob/main/docs/TEST-REPORT.md), plus a [Postman collection in Apna Store](https://github.com/aayush-thathera/apna-store/blob/main/docs/postman.json)
 - **Java:** two full applications in Java 21 and Spring Boot, tested with JUnit 5: [Food First](https://github.com/aayush-thathera/food-first) and [Apna Store](https://github.com/aayush-thathera/apna-store)
 - **Development:** full-stack apps with React, Next.js, Node.js and MongoDB, so I can trace a bug to its cause
 - **3D on the web:** interactive scenes with Three.js, tuned to run smoothly on phones
